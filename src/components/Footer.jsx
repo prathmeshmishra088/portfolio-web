@@ -3,7 +3,7 @@ import { personalInfo, socialLinks, footerContent } from '../data/portfolioData'
 
 const Footer = () => {
   return (
-    <footer className="bg-[#111111] text-[#d4d4d4] py-16 px-6 md:px-12 w-full font-mono text-[10px] md:text-xs tracking-widest flex flex-col justify-between min-h-[50vh]">
+    <footer id="contact" className="bg-[#111111] text-[#d4d4d4] py-16 px-6 md:px-12 w-full font-mono text-[10px] md:text-xs tracking-widest flex flex-col justify-between min-h-[50vh]">
       
       {/* Top Row */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 w-full font-medium">
@@ -40,8 +40,11 @@ const Footer = () => {
           </p>
         </div>
         
-        <div className="flex flex-col gap-3 md:items-center">
-          <a href={`mailto:${personalInfo.emails.primary}`} className="underline hover:text-white transition-colors underline-offset-4 decoration-1 lowercase">
+        <div className="flex flex-col gap-3 md:items-center text-center md:text-center">
+          <p className="text-[#d4d4d4]/80 font-sans text-xs md:text-sm max-w-xs mb-2">
+            Interested in collaborating or have a project in mind? Feel free to reach out to me via email.
+          </p>
+          <a href={`mailto:${personalInfo.emails.primary}`} className="underline hover:text-white transition-colors underline-offset-4 decoration-1 lowercase text-sm font-bold">
             {personalInfo.emails.primary}
           </a>
           {/* Social Links */}

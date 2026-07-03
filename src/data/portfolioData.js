@@ -26,10 +26,6 @@ export const heroContent = {
   subtitle:
     "I build practical projects using Python, Java, Arduino, ESP32, and Unity.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
-  ctaSecondary: {
-    text: "Contact Me",
-    href: "mailto:prathmeshmishra234@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Prathmesh,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
-  },
   ctaResume: { text: "Download Resume", href: "/Resume.pdf" },
 };
 
